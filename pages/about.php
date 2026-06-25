@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Menu Restautant</title>
-    <link rel="stylesheet" href="../assets/css/style.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 
 <body>
@@ -32,11 +32,11 @@
                     </li>
 
                     <li class="nav-item">
-                        <a href="/AB RESTAU/config/pages/about.php" class="nav-link active">À propos</a>
+                        <a href="/AB RESTAU/pages/about.php" class="nav-link active">À propos</a>
                     </li>
 
                     <li class="nav-item">
-                        <a href="/AB RESTAU/config/pages/contact.php" class="nav-link active">Contact</a>
+                        <a href="/AB RESTAU/pages/contact.php" class="nav-link active">Contact</a>
                     </li>
                 </ul>
             </div>

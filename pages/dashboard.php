@@ -4,14 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Menu Restautant</title>
-    <link rel="stylesheet" href="config/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/style.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 
 <body>
     <header class="bg-dark text-white text-center p-4">
         <div class="header-bg">
-            <img src="config/assets/images/shawarma2.jpg" alt="Restaurant Abdalah">
+            <img src="/assets/images/shawarma2.jpg" alt="Restaurant Abdalah">
         </div>
     </header>
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
@@ -32,11 +32,11 @@
                     </li>
 
                     <li class="nav-item">
-                        <a href="config/pages/about.php" class="nav-link active">À propos</a>
+                        <a href="/pages/about.php" class="nav-link active">À propos</a>
                     </li>
 
                     <li class="nav-item">
-                        <a href="config/pages/contact.php" class="nav-link active">Contact</a>
+                        <a href="/pages/contact.php" class="nav-link active">Contact</a>
                     </li>
                 </ul>
             </div>
@@ -64,6 +64,6 @@
     <script
         src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
     </script>
-    <script src="config/assets/js/script.js"></script>
+    <script src="/assets/js/script.js"></script>
 </body>
 </html>

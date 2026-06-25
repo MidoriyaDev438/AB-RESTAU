@@ -32,11 +32,11 @@
                     </li>
 
                     <li class="nav-item">
-                        <a href="/AB RESTAU/config/pages/about.php" class="nav-link active">À propos</a>
+                        <a href="/AB RESTAU/pages/about.php" class="nav-link active">À propos</a>
                     </li>
 
                     <li class="nav-item">
-                        <a href="/AB RESTAU/config/pages/contact.php" class="nav-link active">Contact</a>
+                        <a href="/AB RESTAU/pages/contact.php" class="nav-link active">Contact</a>
                     </li>
                 </ul>
             </div>
